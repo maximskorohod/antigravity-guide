@@ -6,7 +6,7 @@
 
 ## Русский
 
-Материалы к видео «Полный гайд по Antigravity 2.0»: PDF-гайд и три готовые вещи из ролика.
+Материалы к видео [«Полный гайд по Antigravity 2.0»](https://youtu.be/tphHdPPTt7s): PDF-гайд и три готовые вещи из ролика.
 
 ### Скачать
 
@@ -32,7 +32,7 @@ Telegram: https://t.me/maximskorohod · Чат для вопросов: https://
 
 ## English
 
-Companion materials for the video "Antigravity 2.0: the full guide": a PDF guide and three ready-made projects from the video. The guide and setup notes are in Russian; the code works in any language.
+Companion materials for the video ["Antigravity 2.0: the full guide"](https://youtu.be/tphHdPPTt7s): a PDF guide and three ready-made projects from the video. The guide and setup notes are in Russian; the code works in any language.
 
 ### Download
 
